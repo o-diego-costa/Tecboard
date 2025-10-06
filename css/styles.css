@@ -1,0 +1,115 @@
+/* Importando fonte externa - google fontes */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Unbounded:wght@200..900&display=swap');
+
+/* Importação CSS externo - arquivo */
+
+/* Variáveis para estilo */
+@import url(var.css);
+
+/* Reset CSS */
+@import url(reset.css);
+
+
+/* Estilo Desktop */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+header {
+    display: flex;
+    justify-content: flex-start;
+    margin: 75px 0 0 5%;
+}
+
+.container__titulo {
+    font: 700 var(--font-size-titulo) var(--font-titulo);
+    text-align: center;
+    margin-top: 60px;
+}
+
+.container__title-destaque {
+    color: var(--cor-destaque);
+}
+
+.container__texto {
+    font: 400 var(--font-size-texto) var(--font-texto);
+    text-align: center;
+    margin: 24px auto 0;
+    width: 792px;
+}
+
+.container__link {
+    font: var(--font-size-texto) var(--font-texto);
+    color: var(--cor-texto);
+    width: 340px;
+    height: 66px;
+    background-color: var(--cor-destaque);
+
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border: none;
+    border-radius: 36px;
+    margin: 40px auto;
+    transition: 0.5s ease-in-out all;
+}
+
+.container__link:hover {
+    background-color: var(--link-cor-fundo);
+}
+
+.container__link:focus {
+    outline: 2px solid var(--cor-destaque);
+    outline-offset: 4px;
+}
+
+section img {
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0 auto;
+}
+
+
+
+/* Tablet */
+@media (max-width: 820px) {
+
+    header {
+        margin: 65px 0 0 60px;
+    }
+
+    .container__texto {
+        width: 648px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+    
+    header {
+        margin: 32px 0 0 16px;
+    }
+
+    .container__titulo {
+        font-size: 2.5rem;
+    }
+
+    .container__texto {
+        font-size: 1.25rem;
+        width: 340px;
+    }
+
+    .container__link {
+        font-size: 1.25rem;
+        width: 251px;
+
+    }
+
+    section img {
+        width: 340px;
+        height: 230px;
+    }
+}

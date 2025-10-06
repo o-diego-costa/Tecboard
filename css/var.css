@@ -1,0 +1,17 @@
+/* Variáveis para estilo */
+:root {
+    --font-titulo: "Unbounded", sans-serif;
+    --font-texto: "Poppins", sans-serif;
+    
+    --cor-destaque: #9747FF;
+
+    --font-size-titulo: 4rem;
+    --font-size-texto: 1.5rem;
+
+    --cor-texto: #fff;
+    
+    --cor-fundo: #0e1014;
+
+    --link-cor-fundo: #8233E8;
+}
+ 
